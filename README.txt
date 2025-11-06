@@ -1,0 +1,1 @@
+GitHub Pages ready - upload files so index.html is at root. Images in assets/images/ (lowercase).
